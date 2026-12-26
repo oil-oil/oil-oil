@@ -16,6 +16,7 @@ My Products:
 - [Oil Book](https://book.oiloil.org/?utm_source=github&utm_medium=profile) — Illustrated practical guides on Vibe Coding, AI agents, design, and indie products (Chinese).
 - [Oil Find](https://find.oiloil.org) — A fast file search tool for macOS with pinyin matching and advanced search syntax. Press ⇧⌘F and get results as you type.
 - [Oil UI](https://ui.oiloil.org) — AI UI design skills for websites, apps, dashboards, and components, with a gallery of real examples.
+- [Oil Video](https://video.oiloil.org/?utm_source=github&utm_medium=profile) — A video skill for AI agents that makes promos, product demos, and explainers with motion and sound. Open source, with a Pro version for more styles and voiceover videos.
 - [Text-Well](https://text-well.com) — An all-in-one AI tool for grammar checking, rewriting, polishing, and content review.
 - [Wolfcha](https://wolf-cha.com) — An AI-powered version of Werewolf where AI agents reason, deceive, and vote alongside you.
 - [NotchNotes](https://oil-oil.github.io/NotchNotes) — A native macOS Markdown notebook that unfolds from your MacBook notch for quick notes, tasks, links, and screenshots.
@@ -29,6 +30,7 @@ A selection of my open-source AI agent skills for UI design, interactive web ani
 | Skill | What it does | Stars |
 | --- | --- | --- |
 | [oil-ui](https://github.com/oil-oil/oil-ui) | Explore distinct UI directions, compare them side by side, and refine against real screenshots. | [![GitHub Stars](https://img.shields.io/github/stars/oil-oil/oil-ui?style=flat&label=Stars)](https://github.com/oil-oil/oil-ui/stargazers) |
+| [oil-video](https://github.com/oil-oil/oil-video) | Make promos, product demos, and explainer videos in a whiteboard, macOS, or iOS style. | [![GitHub Stars](https://img.shields.io/github/stars/oil-oil/oil-video?style=flat&label=Stars)](https://github.com/oil-oil/oil-video/stargazers) |
 | [oil-motion](https://github.com/oil-oil/oil-motion) | Generate animation sequences and connect them to scrolling, dragging, and pointer interactions. | [![GitHub Stars](https://img.shields.io/github/stars/oil-oil/oil-motion?style=flat&label=Stars)](https://github.com/oil-oil/oil-motion/stargazers) |
 | [beautify-github-readme](https://github.com/oil-oil/beautify-github-readme) | Improve README content and visuals so a project's purpose, examples, and setup are easy to follow. | [![GitHub Stars](https://img.shields.io/github/stars/oil-oil/beautify-github-readme?style=flat&label=Stars)](https://github.com/oil-oil/beautify-github-readme/stargazers) |
 | [draw-ui](https://github.com/oil-oil/draw-ui) | Generate UI mockups and turn designs into working web pages or mini program interfaces. | [![GitHub Stars](https://img.shields.io/github/stars/oil-oil/draw-ui?style=flat&label=Stars)](https://github.com/oil-oil/draw-ui/stargazers) |
